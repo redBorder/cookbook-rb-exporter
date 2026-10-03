@@ -1,6 +1,11 @@
 cookbook-rb-exporter CHANGELOG
 ===============
 
+## 1.2.1
+
+  - manegron
+    - [9568b78] Upload cookbook only if opscode-erchef is active
+
 ## 1.2.0
 
  - Akira Garcia
