@@ -1,6 +1,14 @@
 cookbook-rb-exporter CHANGELOG
 ===============
 
+## 1.2.2
+
+  - Miguel Negrón
+    - [1551488] Merge pull request #32 from redBorder/improvement/#28001_sbom
+  - manegron
+    - [12a9eb7] Generate the SBOM and the vulnerability report of each release
+    - [a2df617] Make the extracted payload writable before copying it
+
 ## 1.2.1
 
   - manegron
